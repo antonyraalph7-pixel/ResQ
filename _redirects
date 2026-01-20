@@ -1,0 +1,3 @@
+# Netlify Redirect Rules
+# This ensures React Router works when you refresh the page on a deployed site
+/*  /index.html  200

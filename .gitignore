@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PHP
+vendor/
+*.cache
+
+# Database
+*.sql.bak
+*.db
+*.sqlite
